@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class=" text-black fw-bold" style="background-color: pink;">
+    <div class="container text-center my-5">
+        <h1 class=" text-black fw-bold" >Welcome, <%=user.name%></h1>
+        <h3 class=" text-black fw-bold" >Welcome, <%=user.email%></h3>
+       
+        <div class="my-5">
+            <img src="<%=user.profileImg%>" alt="Your Img" style="width:150px;height:160px; border-radius:100% ;border: 5px solid white">
+
+        </div>
+        <div class="my-5">
+            <a href="/"  class="btn btn-primary mx-5 fw-bold text-black" >LogOut</a>
+             
+        </div>
+    </div>
+</body>
+</html>
